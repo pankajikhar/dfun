@@ -18,6 +18,6 @@ public class dfunc
     public IActionResult Run([HttpTrigger(AuthorizationLevel.Anonymous, "get", "post")] HttpRequest req)
     {
         _logger.LogInformation("C# HTTP trigger function processed a request.");
-        return new OkObjectResult("Welcome to Azure Functions! This is a simple HTTP trigger function.");
+        return new OkObjectResult("Welcome to Azure Functions! This is a simple HTTP trigger function. This code is from Git");
     }
 }
